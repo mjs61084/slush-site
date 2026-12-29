@@ -2518,7 +2518,7 @@
   {
     "id": "680F21A4-69FA-5EFB-940B-62F19C7C1498",
     "name": "Carmel Pecan Frappe",
-    "category": "featured",
+    "category": "frappe",
     "image": "https://slushiq.com/public/images/carmelpecanfrappe.jpg",
     "variants": {
       "alcoholic": {
@@ -2547,7 +2547,7 @@
   {
     "id": "AFE8CA1F-0B4B-502F-BF76-7D38B721CC49",
     "name": "Low Sugar Pineapple Cranberry Fizz",
-    "category": "featured",
+    "category": "lowSugar",
     "image": "https://slushiq.com/public/images/pineapplecranberryfizz.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2574,7 +2574,7 @@
   {
     "id": "F9E299C1-D000-5936-9C8F-FA088AECBFCB",
     "name": "Tropical Coconut Mango Slush",
-    "category": "featured",
+    "category": "milkshake",
     "image": "https://slushiq.com/public/images/tropicalcoconutmango.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2605,7 +2605,7 @@
   {
     "id": "0357DEB9-B732-59E6-9416-11FECF39E026",
     "name": "Creamy Coffee Frappe",
-    "category": "featured",
+    "category": "frappe",
     "image": "https://slushiq.com/public/images/creamycoffeefrappe.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2638,7 +2638,7 @@
   {
     "id": "FEE346A9-9FB9-5B5F-85B3-5FD7570C8878",
     "name": "Cookies After Dark",
-    "category": "featured",
+    "category": "milkshake",
     "image": "https://slushiq.com/public/images/cookiesafterdark.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2670,7 +2670,7 @@
   {
     "id": "147E6714-65BD-5CC4-931F-A8E6483F2928",
     "name": "Brixley's Cape Cod Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/capecodfreeze.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2698,7 +2698,7 @@
   {
     "id": "6F20B749-D30F-55EB-A246-450A4C57DF89",
     "name": "Orange Creamsicle Slush",
-    "category": "featured",
+    "category": "milkshake",
     "image": "https://slushiq.com/public/images/orangecreamsicle.jpg",
     "variants": {
       "alcoholic": {
@@ -2727,7 +2727,7 @@
   {
     "id": "D8025D75-7F1E-5667-AFE9-31DE223A862E",
     "name": "Midori Coconut Lemonade Slush",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/midoricoconutlemonade.jpg",
     "variants": {
       "alcoholic": {
@@ -2747,7 +2747,7 @@
   {
     "id": "1AF9E6CA-1B6A-5837-B922-4652A36210AC",
     "name": "Lychee Lime Slush",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/lycheelimeslush.jpg",
     "variants": {
       "alcoholic": {
@@ -2768,7 +2768,7 @@
   {
     "id": "00A3E82D-CDC3-50C4-9BC9-8A341045F812",
     "name": "Brixley's Frostbite Mule",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/frostbitemule.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2798,7 +2798,7 @@
   {
     "id": "5A5F8C27-D782-5733-88D9-F783968B4145",
     "name": "Brixley's Tropical Chaos",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/tropicalchaos.jpg",
     "variants": {
       "alcoholic": {
@@ -2822,7 +2822,7 @@
   {
     "id": "74C73E43-7A30-5497-8553-C7026EDB2FA9",
     "name": "Peachy Lemon Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/peachylemonfreeze.jpg",
     "variants": {
       "alcoholic": {
@@ -2850,7 +2850,7 @@
   {
     "id": "8FB1F248-7B6D-5EB1-9F02-A61BE0561CBB",
     "name": "Banana Barrel Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/bananabarrelfreeze.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2875,7 +2875,7 @@
   {
     "id": "718F1621-C35C-576D-A3E4-03FBC7574A56",
     "name": "Blushing Vineyard Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/blushingvineyard.jpg",
     "variants": {
       "alcoholic": {
@@ -2902,7 +2902,7 @@
   {
     "id": "4E827ED2-864A-543B-BE64-BA1C4BEC2B5D",
     "name": "Brixley's Cold Brew Cloud",
-    "category": "featured",
+    "category": "frappe",
     "image": "https://slushiq.com/public/images/coldbrewcloud.jpg",
     "variants": {
       "alcoholic": {
@@ -2933,7 +2933,7 @@
   {
     "id": "9BC1EA71-B627-5B85-8162-85233BBF542B",
     "name": "Blueberry Lemon Drop Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/blueberrylemondrop.jpg",
     "variants": {
       "alcoholic": {
@@ -2961,7 +2961,7 @@
   {
     "id": "4B7A9E7F-08D4-5772-B393-92E8BF2C2255",
     "name": "Electric Blue Lemonade",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/electricbluelemonade.jpg",
     "variants": {
       "alcoholic": {
@@ -2980,7 +2980,7 @@
   {
     "id": "06C214E0-3554-599F-9621-1ECE9E4140DE",
     "name": "Golden Hour Sunrise",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/goldenhoursunrise.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -2999,7 +2999,7 @@
   {
     "id": "B74CAC59-940C-5A5A-A686-0BB95ADD0282",
     "name": "Long Island Icebox",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/longislandicebox.jpg",
     "variants": {
       "alcoholic": {
@@ -3022,7 +3022,7 @@
   {
     "id": "2DDB9401-F695-5F6E-BD49-3B615AAF4FF0",
     "name": "Mango Moonrise",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/mangomoonrise.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -3050,7 +3050,7 @@
   {
     "id": "AA1E3B04-D609-5031-8487-F0ED97B051BC",
     "name": "Orchard Barrel Freeze",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/orchardbarrel.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -3074,7 +3074,7 @@
   {
     "id": "7C821C3A-C0F5-53B8-B636-A9FA767E1527",
     "name": "Orchard Pucker Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/orchardpuckerfreeze.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -3101,7 +3101,7 @@
   {
     "id": "183C4530-79DA-5D92-982A-6F234C4FF82B",
     "name": "Wild Berry Lemonade Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/wildberrylemonade.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -3128,7 +3128,7 @@
   {
     "id": "C1E50DE3-A3B9-52A3-A1EA-2DDB61E085B5",
     "name": "Pick-Your-Flavor Lemonade Freeze",
-    "category": "featured",
+    "category": "slush",
     "image": "https://slushiq.com/public/images/pickyourflavor.jpg",
     "variants": {
       "nonAlcoholic": {
@@ -3154,7 +3154,7 @@
   {
     "id": "3D4FE3F1-C1D5-52A5-9041-522F104D0118",
     "name": "Strawberry Rosé Freeze",
-    "category": "featured",
+    "category": "classics",
     "image": "https://slushiq.com/public/images/strawberryrose.jpg",
     "variants": {
       "alcoholic": {
@@ -3170,7 +3170,507 @@
     },
     "volume": "64 oz (1.9 L)",
     "machineMode": "slush"
+  },
+  {
+    "id": "EB9B903E-3031-4F43-9595-A6CD882D3991",
+    "name": "Banana Cabana Colada",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/bananacabana.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1 cup Banana Rum (240ml)",
+          "1 cup Malibu Original (240ml)",
+          "1 cup Baileys Original Irish Cream (240ml)",
+          "1¼ cups Piña Colada Mix (300ml)",
+          "3¾ cups Water (890ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "milkshake"
+  },
+  {
+    "id": "CDA9AC31-E91F-4048-AA17-64A63668A159",
+    "name": "Blueberry Porch Swing",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/blueberryporch.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5½ cups Simply Blueberry Lemonade (1,300ml)",
+          "1½ cups 80-proof Vodka (350ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
+          "½ cup Water (120ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "7 cups Simply Blueberry Lemonade (1,650ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "¾ cup Water (180ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "72BC9062-A132-43E9-9292-8E6350C5C440",
+    "name": "Blue Raspberry Blizzard",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/blueraspblizzard.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1 packet Unsweetened Blue Raspberry Lemonade Kool-Aid",
+          "1½ cups 80-proof Vodka (350ml)",
+          "1 cup 2:1 Simple Syrup (240ml)",
+          "1 cup Kirkland Organic Lemonade (240ml)",
+          "4½ cups Water (1,060ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1 packet Unsweetened Blue Raspberry Lemonade Kool-Aid",
+          "1 cup 2:1 Simple Syrup (240ml)",
+          "¾ cup Kirkland Organic Lemonade (180ml)",
+          "6¼ cups Water (1,480ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "88E1F921-32F0-4A5B-A981-90A7018E2A4D",
+    "name": "Cadillac Margarita Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/cadillacmargarita.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1 cup Blanco Tequila (240ml)",
+          "½ cup Grand Marnier (120ml)",
+          "1 cup Lime Juice (240ml)",
+          "1 cup 2:1 Simple Syrup (240ml)",
+          "4½ cups Water (1,060ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "16F5EF36-A402-4F41-802F-4269C1C67962",
+    "name": "Coconut Margarita Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/coconutmargarita.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1¼ cups 1800 Coconut Tequila (300ml)",
+          "¼ cup Orange Liqueur (60ml)",
+          "¾ cup Lime Juice (180ml)",
+          "1 cup Coconut Syrup (240ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "4½ cups Water (1,060ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "04D0FCCB-1661-4733-8CC5-D79877719E46",
+    "name": "Echale Passion Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/echalepassion.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1½ cups 80-proof Mezcal (350ml)",
+          "3 cups Passion Fruit Juice or Nectar (710ml)",
+          "½ cup Lime Juice (120ml)",
+          "¾ cup 2:1 Simple Syrup (180ml)",
+          "2¼ cups Water (530ml)",
+          "Jalapeño for garnish"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "6A6B0E12-7D5D-47FB-9931-18C5D2A57F5C",
+    "name": "Ginny Ginger Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/ginnyginger.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1½ cups 80-proof Gin (350ml)",
+          "4 cups Ginger Beer (950ml)",
+          "¾ cup Sprite (180ml)",
+          "½ cup Lime Juice (120ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
+          "¾ cup Water (180ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5 cups Nonalcoholic Ginger Beer (1,180ml)",
+          "1 cup Sprite (240ml)",
+          "½ cup Lime Juice (120ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "1¼ cups Water (300ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "4C5345D0-317D-47B3-89C4-ABD6B01F8A0A",
+    "name": "Green Lagoon Punch",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/greenlagoon.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "½ cup Blue Curaçao Liqueur (120ml)",
+          "½ cup Malibu Original (120ml)",
+          "½ cup Midori (120ml)",
+          "½ cup Captain Morgan Spiced Rum (120ml)",
+          "1 cup Pineapple Juice (240ml)",
+          "½ cup Sweet & Sour Mix (120ml)",
+          "2¼ cups Sprite (530ml)",
+          "2¼ cups Water (530ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "¼ cup Nonalcoholic Blue Curaçao Syrup (60ml)",
+          "¼ cup Coconut Syrup (60ml)",
+          "¼ cup Melon Syrup (60ml)",
+          "2 cups Pineapple Juice (470ml)",
+          "½ cup Sweet & Sour Mix (120ml)",
+          "3 cups Sprite (710ml)",
+          "1¾ cups Water (410ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "E156EC46-58F4-4C1D-8F5C-296F3DAA152F",
+    "name": "Lemon Lightning Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/lemonlightning.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5 cups Kirkland Organic Lemonade (1,180ml)",
+          "1 cup Sprite (240ml)",
+          "1½ cups 80-proof Vodka (350ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "¼ cup Water (60ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "6¼ cups Kirkland Organic Lemonade (1,480ml)",
+          "1 cup Sprite (240ml)",
+          "¾ cup Water (180ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "1EF06015-4773-47B9-8C47-8292BF4A2D1C",
+    "name": "Low Sugar Cran-Apple Chill",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/lowsugarcranapple.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "6¾ cups Low-Sugar Cran-Apple (1,600ml)",
+          "1¼ cups 80-proof Vodka (300ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "7¾ cups Low-Sugar Cran-Apple (1,830ml)",
+          "¼ cup Powdered Allulose (58g) or ¼ cup Liquid Allulose (60ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "6405A676-B7C3-49FF-9034-973A32E771FC",
+    "name": "Pineapple Mezcal Margarita Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/mezcalmargarita.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1¼ cups 80-proof Mezcal (300ml)",
+          "¼ cup Orange Liqueur (60ml)",
+          "3 cups Pineapple Juice (710ml)",
+          "½ cup Lime Juice (120ml)",
+          "¾ cup 2:1 Simple Syrup (180ml)",
+          "2¼ cups Water (530ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "8576E1B5-73FD-4A9B-B0CE-71A363C502A7",
+    "name": "Midnight Coffee Martini",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/midnightmocha.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "4 cups Cold-Brew Coffee (950ml)",
+          "1 cup 80-proof Vodka (240ml)",
+          "¾ cup Kahlúa (180ml)",
+          "½ cup Baileys Original Irish Cream (120ml)",
+          "¾ cup 2:1 Simple Syrup (180ml)",
+          "1 cup Water (240ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5 cups Cold-Brew Coffee (1,180ml)",
+          "1½ cups Whole Milk (350ml)",
+          "½ cup Heavy Whipping Cream (120ml)",
+          "1 cup 2:1 Simple Syrup (240ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "frappe"
+  },
+  {
+    "id": "74D21500-0039-4B47-9908-7CD5E5702B2D",
+    "name": "Peanut Butter Cloud",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/peanutbuttercloud.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "4 cups Whole Milk (950ml)",
+          "½ cup Heavy Whipping Cream (120ml)",
+          "1 cup Peanut Butter Syrup (240ml)",
+          "1½ cups 80-proof Vodka (350ml)",
+          "1 cup Water (240ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "6 cups Whole Milk (1,420ml)",
+          "½ cup Heavy Whipping Cream (120ml)",
+          "¾ cup Peanut Butter Syrup (180ml)",
+          "¾ cup Water (180ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "milkshake"
+  },
+  {
+    "id": "481E81EE-0693-4F87-862B-79B894EC85E1",
+    "name": "Pineapple Paradise Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/pineappleparadise.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5¼ cups Pineapple Juice (1,240ml)",
+          "1½ cups 80-proof White Rum (350ml)",
+          "½ cup Lime Juice (120ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
+          "¼ cup Water (60ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "7 cups Pineapple Juice (1,650ml)",
+          "½ cup Lime Juice (120ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "¼ cup Water (60ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "69A6B753-DAF3-47A8-9523-8B4328CF0877",
+    "name": "Pink Horizon Paloma",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/pinkhorizon.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "3 cups Grapefruit Juice (710ml)",
+          "1½ cups 80-proof Blanco Tequila (350ml)",
+          "½ cup Lime Juice (120ml)",
+          "2¼ cups Squirt (530ml)",
+          "¾ cup 2:1 Simple Syrup (180ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "4 cups Grapefruit Juice (950ml)",
+          "½ cup Lime Juice (120ml)",
+          "3 cups Squirt (710ml)",
+          "½ cup 2:1 Simple Syrup (120ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "3A4C65BE-A592-43A6-9422-6D1162941B71",
+    "name": "Polar Blue Lagoon",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/polarblue.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "1 cup 80-proof Vodka (240ml)",
+          "¾ cup Blue Curaçao Liqueur (180ml)",
+          "5 cups Sprite (1,180ml)",
+          "½ cup Lime Juice (120ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "½ cup Water (120ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "¼ cup Nonalcoholic Blue Curaçao Syrup (60ml)",
+          "6 cups Sprite (1,420ml)",
+          "½ cup Lime Juice (120ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "1 cup Water (240ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "5B978609-D28D-4600-B067-3D52E830BDFC",
+    "name": "Midnight Berry Sangria Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/sangriafreeze.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5 cups Stella Rosa Black (1,180ml)",
+          "2 cups Cran-Raspberry Juice (470ml)",
+          "¼ cup Orange Liqueur (60ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "½ cup Water (120ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "A425A973-7B41-4E00-8469-0AFCE77A9AA0",
+    "name": "Seabreeze Freeze",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/seabreezefreeze.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "3½ cups Cranberry Juice Cocktail (830ml)",
+          "2½ cups Grapefruit Juice (590ml)",
+          "1½ cups 80-proof Vodka (350ml)",
+          "½ cup 2:1 Simple Syrup (120ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "4¼ cups Cranberry Juice Cocktail (1,010ml)",
+          "3 cups Grapefruit Juice (710ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "½ cup Water (120ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
+  },
+  {
+    "id": "7606191D-C8B8-44AE-B206-639126E0658D",
+    "name": "Strawberry Shortcake Splash",
+    "category": "featured",
+    "image": "https://slushiq.com/public/images/strawberryshortcake.jpg",
+    "variants": {
+      "alcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "5½ cups White Cran-Strawberry Juice (1,300ml)",
+          "1½ cups 80-proof Vodka (350ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
+          "½ cup Water (120ml)",
+          "1 teaspoon Vanilla Extract (5ml)"
+        ]
+      },
+      "nonAlcoholic": {
+        "volume": "64 oz (1.9 L)",
+        "ingredients": [
+          "7 cups White Cran-Strawberry Juice (1,650ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "¾ cup Water (180ml)",
+          "1 teaspoon Alcohol-Free Vanilla Flavoring (5ml)"
+        ]
+      }
+    },
+    "volume": "64 oz (1.9 L)",
+    "machineMode": "slush"
   }
 ]
-
-
