@@ -3181,10 +3181,10 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "1 cup Banana Rum (240ml)",
-          "1 cup Malibu Original (240ml)",
-          "1 cup Baileys Original Irish Cream (240ml)",
+          "1 cup Coconut Rum (240ml)",
+          "1 cup Irish Cream Liqueur (240ml)",
           "1¼ cups Piña Colada Mix (300ml)",
-          "3¾ cups Water (890ml)"
+          "3¾ cups Cold Water (890ml)"
         ]
       }
     },
@@ -3297,11 +3297,11 @@
       "alcoholic": {
         "volume": "64 oz (1.9 L)",
         "ingredients": [
-          "1½ cups 80-proof Mezcal (350ml)",
-          "3 cups Passion Fruit Juice or Nectar (710ml)",
+          "1½ cups Mezcal (350ml)",
+          "4½ cups Cranberry Passion Fruit Juice Drink (1,065ml)",
           "½ cup Lime Juice (120ml)",
           "¾ cup 2:1 Simple Syrup (180ml)",
-          "2¼ cups Water (530ml)",
+          "¾ cup Cold Water (180ml)",
           "Jalapeño for garnish"
         ]
       }
@@ -3350,25 +3350,26 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "½ cup Blue Curaçao Liqueur (120ml)",
-          "½ cup Malibu Original (120ml)",
-          "½ cup Midori (120ml)",
-          "½ cup Captain Morgan Spiced Rum (120ml)",
+          "½ cup Coconut Rum (120ml)",
+          "½ cup Melon Liqueur (120ml)",
+          "½ cup Spiced Rum (120ml)",
           "1 cup Pineapple Juice (240ml)",
           "½ cup Sweet & Sour Mix (120ml)",
-          "2¼ cups Sprite (530ml)",
-          "2¼ cups Water (530ml)"
+          "2¼ cups Lemon-Lime Soda (530ml)",
+          "¼ cup 2:1 Simple Syrup (60ml)",
+          "2 cups Cold Water (470ml)"
         ]
       },
       "nonAlcoholic": {
         "volume": "64 oz (1.9 L)",
         "ingredients": [
-          "¼ cup Nonalcoholic Blue Curaçao Syrup (60ml)",
+          "¼ cup Blue Curaçao Syrup (60ml)",
           "¼ cup Coconut Syrup (60ml)",
           "¼ cup Melon Syrup (60ml)",
           "2 cups Pineapple Juice (470ml)",
           "½ cup Sweet & Sour Mix (120ml)",
-          "3 cups Sprite (710ml)",
-          "1¾ cups Water (410ml)"
+          "¾ cup Lemon-Lime Soda (180ml)",
+          "4 cups Cold Water (950ml)"
         ]
       }
     },
@@ -3458,9 +3459,9 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "4 cups Cold-Brew Coffee (950ml)",
-          "1 cup 80-proof Vodka (240ml)",
-          "¾ cup Kahlúa (180ml)",
-          "½ cup Baileys Original Irish Cream (120ml)",
+          "1 cup Vodka (240ml)",
+          "¾ cup Coffee Liqueur (180ml)",
+          "½ cup Irish Cream Liqueur (120ml)",
           "¾ cup 2:1 Simple Syrup (180ml)",
           "1 cup Water (240ml)"
         ]
@@ -3487,11 +3488,11 @@
       "alcoholic": {
         "volume": "64 oz (1.9 L)",
         "ingredients": [
-          "4 cups Whole Milk (950ml)",
+          "3¼ cups Whole Milk (770ml)",
           "½ cup Heavy Whipping Cream (120ml)",
           "1 cup Peanut Butter Syrup (240ml)",
-          "1½ cups 80-proof Vodka (350ml)",
-          "1 cup Water (240ml)"
+          "1½ cups Vodka (350ml)",
+          "1¾ cups Cold Water (410ml)"
         ]
       },
       "nonAlcoholic": {
@@ -3545,11 +3546,12 @@
       "alcoholic": {
         "volume": "64 oz (1.9 L)",
         "ingredients": [
-          "3 cups Grapefruit Juice (710ml)",
-          "1½ cups 80-proof Blanco Tequila (350ml)",
+          "2½ cups Grapefruit Juice (590ml)",
+          "1½ cups Blanco Tequila (350ml)",
           "½ cup Lime Juice (120ml)",
-          "2¼ cups Squirt (530ml)",
-          "¾ cup 2:1 Simple Syrup (180ml)"
+          "2¼ cups Grapefruit Soda (530ml)",
+          "¾ cup 2:1 Simple Syrup (180ml)",
+          "½ cup Cold Water (120ml)"
         ]
       },
       "nonAlcoholic": {
@@ -3574,22 +3576,21 @@
       "alcoholic": {
         "volume": "64 oz (1.9 L)",
         "ingredients": [
-          "1 cup 80-proof Vodka (240ml)",
+          "1 cup Vodka (240ml)",
           "¾ cup Blue Curaçao Liqueur (180ml)",
-          "5 cups Sprite (1,180ml)",
+          "5½ cups Lemon-Lime Soda (1,300ml)",
           "½ cup Lime Juice (120ml)",
-          "¼ cup 2:1 Simple Syrup (60ml)",
-          "½ cup Water (120ml)"
+          "¼ cup 2:1 Simple Syrup (60ml)"
         ]
       },
       "nonAlcoholic": {
         "volume": "64 oz (1.9 L)",
         "ingredients": [
-          "¼ cup Nonalcoholic Blue Curaçao Syrup (60ml)",
-          "6 cups Sprite (1,420ml)",
+          "¼ cup Blue Curaçao Syrup (60ml)",
+          "5¼ cups Lemon-Lime Soda (1,240ml)",
           "½ cup Lime Juice (120ml)",
           "¼ cup 2:1 Simple Syrup (60ml)",
-          "1 cup Water (240ml)"
+          "1¾ cups Cold Water (410ml)"
         ]
       }
     },
