@@ -226,7 +226,7 @@
         "ingredients": [
           "6¼ cups Peppermint Hot Cocoa prepared and cooled (1,500ml)",
           "1½ cups Milk (360ml)",
-          "¼ cup Simple Syrup (60ml)"
+          "¼ cup 2:1 Simple Syrup (60ml)"
         ]
       },
       "alcoholic": {
@@ -235,7 +235,7 @@
           "5¼ cups Peppermint Hot Cocoa prepared and cooled (1,260ml)",
           "1¼ cups Milk (300ml)",
           "1 cup Vodka (240ml)",
-          "¼ cup Simple Syrup (60ml)"
+          "¼ cup 2:1 Simple Syrup (60ml)"
         ]
       }
     },
@@ -469,7 +469,7 @@
         "ingredients": [
           "5¼ cups Lemonade (1,260ml)",
           "1½ cups Vodka (360ml)",
-          "½ cup 2:1 Syrup (120ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
           "¾ cup Water (180ml)"
         ]
       },
@@ -477,7 +477,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "5¼ cups Lemonade (1,260ml)",
-          "½ cup 2:1 Syrup (120ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
           "2¼ cups Water (540ml)"
         ]
       }
@@ -1507,7 +1507,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "4½ cups Strawberry Juice (1,080ml)",
-          "½ can Sweetened Condensed Milk (~200ml)",
+          "¾ cup Sweetened Condensed Milk (180ml)",
           "¾ cup Vodka (180ml)",
           "2½ cups Cold Water (600ml)"
         ]
@@ -1516,7 +1516,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "4½ cups Strawberry Juice (1,080ml)",
-          "½ can Sweetened Condensed Milk (~200ml)",
+          "¾ cup Sweetened Condensed Milk (180ml)",
           "3½ cups Cold Water (840ml)"
         ]
       }
@@ -1716,7 +1716,7 @@
         "ingredients": [
           "5¾ cups Apple Cider (1,380ml)",
           "¾ cup Peanut Butter Syrup (180ml)",
-          "¾ cup Simple Syrup (180ml)",
+          "¾ cup 2:1 Simple Syrup (180ml)",
           "½ cup Water (120ml)"
         ]
       },
@@ -2269,7 +2269,7 @@
         "ingredients": [
           "1½ cups Crown Royal Vanilla (360ml)",
           "6¼ cups Cola Zero (1,500ml)",
-          "¼ cup Powdered Allulose (58g) or ¼ cup Liquid Allulose (60ml)"
+          "¼ cup Liquid Allulose (60ml) or ¼ cup Powdered Allulose (58g)"
         ]
       }
     },
@@ -2304,7 +2304,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "7¾ cups Sugar Free Shirley Temple Soda (1,860ml)",
-          "¼ cup Powdered Allulose (58g) or ¼ cup Liquid Allulose (60ml)"
+          "¼ cup Liquid Allulose (60ml) or ¼ cup Powdered Allulose (58g)"
         ]
       },
       "alcoholic": {
@@ -2312,7 +2312,7 @@
         "ingredients": [
           "1½ cups vodka (360ml)",
           "6¼ cups Sugar Free Shirley Temple Soda (1,500ml)",
-          "¼ cup Powdered Allulose (58g) or ¼ cup Liquid Allulose (60ml)"
+          "¼ cup Liquid Allulose (60ml) or ¼ cup Powdered Allulose (58g)"
         ]
       }
     },
@@ -2381,7 +2381,7 @@
         "ingredients": [
           "1½ cups Crown Royal (360ml)",
           "6¼ cups Cola Zero (1,500ml)",
-          "¼ cup Powdered Allulose (58g) or ¼ cup Liquid Allulose (60ml)"
+          "¼ cup Liquid Allulose (60ml) or ¼ cup Powdered Allulose (58g)"
         ]
       }
     },
@@ -2398,7 +2398,7 @@
       "2 cups Tequila (480ml)",
       "½ cup Sugar-Free Orange Syrup (120ml)",
       "1½ cups Lime Juice (360ml)",
-      "½ cup Powdered Allulose (95g) or ½ cup Liquid Allulose (120ml)",
+      "½ cup Liquid Allulose (120ml) or ½ cup Powdered Allulose (95g)",
       "3½ cups Water (840ml)"
     ],
     "machineMode": "slush"
@@ -2413,7 +2413,7 @@
       "1¾ cups Tequila (420ml)",
       "¾ cup Orange Liqueur (180ml)",
       "1½ cups Lime Juice (360ml)",
-      "½ cup Powdered Allulose (95g) or ½ cup Liquid Allulose (120ml)",
+      "½ cup Liquid Allulose (120ml) or ½ cup Powdered Allulose (95g)",
       "3½ cups Water (840ml)"
     ],
     "machineMode": "slush"
@@ -2428,7 +2428,7 @@
       "2 cups Tequila (480ml)",
       "½ cup Sugar-Free Strawberry Syrup (120ml)",
       "1½ cups Lime Juice (360ml)",
-      "½ cup Powdered Allulose (95g) or ½ cup Liquid Allulose (120ml)",
+      "½ cup Liquid Allulose (120ml) or ½ cup Powdered Allulose (95g)",
       "3½ cups Water (840ml)"
     ],
     "machineMode": "slush"
@@ -2517,7 +2517,7 @@
   },
   {
     "id": "680F21A4-69FA-5EFB-940B-62F19C7C1498",
-    "name": "Carmel Pecan Frappe",
+    "name": "Caramel Pecan Frappe",
     "category": "frappe",
     "image": "https://slushiq.com/public/images/carmelpecanfrappe.jpg",
     "variants": {
@@ -2526,8 +2526,8 @@
         "ingredients": [
           "1 cup Vodka (240ml)",
           "1 cup Coffee Liqueur (240ml)",
-          "2 oz Sugar-Free Carmel Pecan Syrup (50ml)",
-          "½ cup 2:1 Simple Syrup (160ml)",
+          "2 oz Sugar-Free Caramel Pecan Syrup (60ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
           "5 cups Water (1200ml)"
         ]
       },
@@ -2535,7 +2535,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "6 cups Cold Brew Coffee (1420ml)",
-          "2 oz Sugar-Free Carmel Pecan Syrup (60ml)",
+          "2 oz Sugar-Free Caramel Pecan Syrup (60ml)",
           "1 cup 2:1 Simple Syrup (240ml)",
           "¾ cup Water (180ml)"
         ]
@@ -2555,7 +2555,7 @@
         "ingredients": [
           "4 cups Pineapple-Cranberry Low Sugar (950ml)",
           "3½ cups Zero Sugar Citrus Soda (830ml)",
-          "10 tbsp Allulose (120g)"
+          "½ cup Liquid Allulose (120ml) or ½ cup Powdered Allulose (95g)"
         ]
       },
       "alcoholic": {
@@ -2564,7 +2564,7 @@
           "3¼ cups Pineapple Cranberry Low Sugar (770ml)",
           "2¾ cups Zero Sugar Citrus Soda (650ml)",
           "1½ cups Vodka (350ml)",
-          "11 tbsp Allulose (130g)"
+          "½ cup Liquid Allulose (120ml) or ½ cup Powdered Allulose (95g)"
         ]
       }
     },
@@ -2614,7 +2614,7 @@
           "3 cups Coffee (710ml)",
           "3 cups Milk (710ml)",
           "½ cup Cool Whip (120ml)",
-          "7 oz Sweetened Condensed Milk (210ml)",
+          "¾ cup Sweetened Condensed Milk (180ml)",
           "2 tbsp 2:1 Simple Syrup (30ml)",
           "½ cup Water (120ml)"
         ]
@@ -2625,7 +2625,7 @@
           "2½ cups Coffee (590ml)",
           "2¼ cups Milk (530ml)",
           "½ cup Cool Whip (120ml)",
-          "7 oz Sweetened Condensed Milk (210ml)",
+          "¾ cup Sweetened Condensed Milk (180ml)",
           "1½ cups Vodka (350ml)",
           "¼ cup 2:1 Simple Syrup (60ml)",
           "1 oz Water (30ml)"
@@ -2677,7 +2677,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "7¼ cups Cranberry Cocktail Juice (1720ml)",
-          "½ cups Lime Juice (120ml)",
+          "½ cup Lime Juice (120ml)",
           "1 oz 2:1 Simple Syrup (30ml)",
           "1 oz Water (30ml)"
         ]
@@ -2717,7 +2717,7 @@
           "6 cups Orange Soda (1420ml)",
           "5 tbsp Sweetened Condensed Milk (70ml)",
           "1 tsp Vanilla Extract (5ml)",
-          "1½ cups Water (400ml)"
+          "1½ cups Water (360ml)"
         ]
       }
     },
@@ -2757,7 +2757,7 @@
           "¾ cup Lychee Liqueur (180ml)",
           "4½ cups Lychee Juice (1060ml)",
           "¾ cup Lime Juice (180ml)",
-          "½ cup 2:1 Simple Syrup (150ml)",
+          "½ cup 2:1 Simple Syrup (120ml)",
           "3 oz Water (90ml)"
         ]
       }
@@ -2922,8 +2922,8 @@
           "2¾ cups Cold Brew Coffee (650ml)",
           "2½ cups Whole Milk (590ml)",
           "¾ cup Heavy Cream (180ml)",
-          "¾ cup 2:1 Simple Syrup (210ml)",
-          "1 cup Water (270ml)"
+          "¾ cup 2:1 Simple Syrup (180ml)",
+          "1 cup Water (240ml)"
         ]
       }
     },
@@ -2989,7 +2989,7 @@
           "3¼ cups Orange Juice (770ml)",
           "3¼ cups Pineapple Juice (770ml)",
           "3 oz Grenadine (90ml)",
-          "1 cup Water (260ml)"
+          "1 cup Water (240ml)"
         ]
       }
     },
@@ -3163,8 +3163,8 @@
           "4 cups Rosé Wine (950ml)",
           "½ cup Strawberry Purée (120ml)",
           "¼ cup Triple Sec (60ml)",
-          "½ cup 2:1 Simple Syrup (140ml)",
-          "2½ cups Water (620ml)"
+          "½ cup 2:1 Simple Syrup (120ml)",
+          "2½ cups Water (590ml)"
         ]
       }
     },
@@ -3420,7 +3420,7 @@
         "volume": "64 oz (1.9 L)",
         "ingredients": [
           "7¾ cups Low-Sugar Cran-Apple (1,830ml)",
-          "¼ cup Powdered Allulose (58g) or ¼ cup Liquid Allulose (60ml)"
+          "¼ cup Liquid Allulose (60ml) or ¼ cup Powdered Allulose (58g)"
         ]
       }
     },
